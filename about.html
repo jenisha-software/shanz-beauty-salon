@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | SHANZ Beauty Salon & Academy</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- RESPONSIVE HEADER -->
+<header class="header">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+        <img src="shanz-logo.png" alt="SHANZ Logo">
+        <div class="brand-name">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="main-navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="mobile-contact-link">Contact</a>
+    </nav>
+
+    <!-- DESKTOP CONTACT BUTTON -->
+    <a href="contact.html" class="contact-btn header-contact-btn">
+        Contact
+    </a>
+
+</header>
+
+<!-- ABOUT MOBILE MENU SCRIPT -->
+<script>
+const aboutHeader = document.querySelector(".header");
+const aboutMenuToggle = document.querySelector(".menu-toggle");
+
+if (aboutHeader && aboutMenuToggle) {
+    aboutMenuToggle.addEventListener("click", () => {
+        const isOpen = aboutHeader.classList.toggle("menu-open");
+
+        aboutMenuToggle.setAttribute("aria-expanded", isOpen);
+        aboutMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+    });
+
+    aboutHeader.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            aboutHeader.classList.remove("menu-open");
+            aboutMenuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+</script>
+
+    <!-- ABOUT HERO SECTION -->
+    <section class="about-hero">
+
+        <div class="about-hero-content">
+            <h1>Welcome to SHANZ Beauty Salon & Academy</h1>
+            <p>Where Beauty Meets Confidence</p>
+        </div>
+
+    </section>
+
+
+    
+   
+<!-- ABOUT INTRODUCTION SECTION -->
+<section class="about-intro">
+
+    <div class="about-intro-image">
+        <img src="shanz-logo.png" alt="SHANZ Beauty Salon Logo">
+    </div>
+
+    <div class="about-intro-content">
+
+        <span>ABOUT SHANZ BEAUTY SALON</span>
+
+        <h2>Welcome to SHANZ Beauty Salon & Academy</h2>
+
+        <p>
+            Welcome to SHANZ Beauty Salon & Academy,
+            where beauty, creativity and personal care
+            come together. We believe that every woman
+            deserves to feel beautiful, confident and
+            comfortable in her own style.
+        </p>
+
+        <p>
+            Beauty is more than just appearance. It is
+            about expressing your personality, celebrating
+            your individuality and feeling confident in
+            the way you present yourself.
+        </p>
+
+        <p>
+            At SHANZ, we offer beauty services including
+            makeup, hairstyling, nail care and mehndi.
+            Each service is approached with attention
+            to detail and a focus on individual preferences.
+        </p>
+
+        <p>
+            We understand that every client has different
+            beauty needs and expectations. That is why
+            we value personal attention and aim to make
+            every visit a comfortable and pleasant experience.
+        </p>
+
+        <p>
+            Whether you are getting ready for a special
+            occasion or simply taking time for yourself,
+            SHANZ is here to help you celebrate your
+            beauty and personal style.
+        </p>
+
+        <p>
+            Our aim is simple: to make every woman feel
+            valued, refreshed and confident.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- OUR PHILOSOPHY -->
+<section class="philosophy-section">
+
+    <div class="philosophy-heading">
+        <h2>Our Philosophy</h2>
+
+        <p>
+            At SHANZ Beauty Salon, our philosophy is simple:
+            beauty should feel effortless, enjoyable, and personalized.
+        </p>
+
+        <p class="philosophy-description">
+            Built on passion and a commitment to beauty, SHANZ
+            is a place where every woman is welcomed, cared for,
+            and encouraged to feel confident and beautiful.
+            We believe in celebrating individuality through
+            thoughtful beauty care and personal attention.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- MISSION AND VISION -->
+<section class="mission-vision-section">
+
+    <div class="mission-vision-container">
+
+        <!-- MISSION CARD -->
+        <div class="mission-vision-card">
+
+            <div class="mission-vision-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12.5L9.5 17L19 7"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"/>
+                    <path d="M3 12.5L7.5 17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <h3>MISSION</h3>
+
+            <p>
+                Our mission is to provide quality beauty services
+                that enhance confidence and self-expression.
+                At SHANZ Beauty Salon, we are committed to
+                delivering personalized beauty care in a
+                comfortable and welcoming environment,
+                ensuring every client receives thoughtful
+                attention and a pleasant experience.
+            </p>
+
+        </div>
+
+
+        <!-- VISION CARD -->
+        <div class="mission-vision-card">
+
+            <div class="mission-vision-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 12C4.5 7.5 8 5 12 5C16 5 19.5 7.5 22 12C19.5 16.5 16 19 12 19C8 19 4.5 16.5 2 12Z"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linejoin="round"/>
+                    <circle cx="12" cy="12" r="3"
+                        stroke="currentColor"
+                        stroke-width="2"/>
+                </svg>
+            </div>
+
+            <h3>VISION</h3>
+
+            <p>
+                Our vision is to grow as a trusted beauty
+                destination, delivering quality beauty
+                experiences through creativity, care and
+                attention to detail. We aspire to create
+                a welcoming space where every woman feels
+                valued, confident and beautiful.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OUR EXPERIENCE SECTION -->
+<section class="experience-section">
+
+    <div class="experience-image">
+        <img src="about1.jpg" alt="SHANZ Beauty Services">
+    </div>
+
+    <div class="experience-content">
+
+        <span>OUR EXPERIENCE</span>
+
+        <h2>Professional Beauty Care You Can Trust</h2>
+
+        <p>
+            At SHANZ Beauty Salon & Academy, we are passionate
+            about beauty, creativity and personal care.
+            We aim to make every client feel welcomed,
+            comfortable and confident through our beauty services.
+        </p>
+
+        <p>
+            We believe every client deserves personal attention
+            and beauty services that suit her individual style.
+            From makeup and hairstyling to nail care and mehndi,
+            we focus on understanding your preferences and
+            giving attention to every detail.
+        </p>
+
+        <p>
+            Our approach combines creativity, care and a
+            commitment to quality. Whether you are preparing
+            for a special occasion or enjoying a moment of
+            self-care, we want your experience at SHANZ
+            to feel pleasant, relaxing and special.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- APPOINTMENT CTA SECTION -->
+<section class="about-appointment">
+    <div class="appointment-content">
+        <span>YOUR BEAUTY JOURNEY STARTS HERE</span>
+        <h2>Ready to Feel Beautiful & Confident?</h2>
+        <p>
+            Take a moment for yourself. Visit SHANZ Beauty Salon
+            and enjoy beauty care designed around you.
+        </p>
+        <a href="appointment.html" class="primary-btn">
+    BOOK APPOINTMENT
+</a>
+    </div>
+</section>
+
+<!-- MAIN FOOTER -->
+<footer class="main-footer">
+    <div class="footer-content">
+
+        <div class="footer-info">
+            <img src="shanz-logo.png" alt="SHANZ Logo">
+            <h3>SHANZ Beauty Salon & Academy</h3>
+            <p>Beauty, creativity and personal care come together at SHANZ.</p>
+        </div>
+
+        <div class="footer-menu">
+            <h3>QUICK LINKS</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>VISIT US</h3>
+            <p>Rama Towers, Anna Salai, New Colony, Melachinthamani, Tiruchirappalli, Tamil Nadu 620002, India.</p>
+            <a href="contact.html">Get in Touch</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026 SHANZ Beauty Salon & Academy | All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919962991888"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with SHANZ on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.917-2.207-.242-.579-.487-.5-.669-.51-.173-.009-.371-.011-.57-.011-.198 0-.52.074-.792.371s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.051 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.89-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.438 9.886-9.886 9.886m8.41-18.295A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.946L.05 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.83 11.83 0 0 0-3.475-8.411"/>
+    </svg>
+
+    WhatsApp
+</a>
+
+</body>
+</html>

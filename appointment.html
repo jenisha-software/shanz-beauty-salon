@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book an Appointment | SHANZ Beauty Salon</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo-area">
+        <img src="shanz-logo.png" alt="SHANZ Logo">
+
+        <div class="brand-name">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+
+</header>
+
+
+    <!-- APPOINTMENT HERO -->
+    <section class="appointment-hero">
+        <div>
+            <span>SHANZ BEAUTY SALON & ACADEMY</span>
+            <h1>Book Your Appointment</h1>
+            <p>Make time for yourself. Your beauty experience starts here.</p>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT FORM -->
+    <section class="appointment-page-section">
+
+        <div class="appointment-page-heading">
+            <span>WE'RE READY TO WELCOME YOU</span>
+            <h2>Schedule Your Visit</h2>
+            <p>Fill in your details and let us know how we can help you.</p>
+        </div>
+
+        <form class="appointment-form">
+
+            <div class="appointment-form-grid">
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Select Service</label>
+                    <select id="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Bridal Makeup</option>
+                        <option>Party Makeup</option>
+                        <option>Hairstyling</option>
+                        <option>Hair Treatment</option>
+                        <option>Facial & Skin Care</option>
+                        <option>Nail Care</option>
+                        <option>Mehndi</option>
+                        <option>Beauty Training</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointment-date">Preferred Date</label>
+                    <input type="date" id="appointment-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointment-time">Preferred Time</label>
+                    <select id="appointment-time" required>
+                        <option value="">Choose a time</option>
+                        <option>10:00 AM</option>
+                        <option>11:00 AM</option>
+                        <option>12:00 PM</option>
+                        <option>01:00 PM</option>
+                        <option>02:00 PM</option>
+                        <option>03:00 PM</option>
+                        <option>04:00 PM</option>
+                        <option>05:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address (Optional)</label>
+                    <input type="email" id="customer-email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="customer-message">Additional Message</label>
+                    <textarea id="customer-message" rows="4" placeholder="Tell us about your requirements"></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="appointment-submit-btn">
+                REQUEST AN APPOINTMENT
+            </button>
+
+            <p class="appointment-note">
+                Your appointment will be confirmed by our salon team.
+            </p>
+
+        </form>
+    </section>
+
+</body>
+</html>

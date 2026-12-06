@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | SHANZ Beauty Salon & Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<!-- RESPONSIVE HEADER -->
+<header class="header">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+        <img src="shanz-logo.png" alt="SHANZ Logo">
+        <div class="brand-name">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="main-navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="mobile-contact-link">Contact</a>
+    </nav>
+
+    <!-- DESKTOP CONTACT BUTTON -->
+    <a href="contact.html" class="contact-btn header-contact-btn">
+        Contact
+    </a>
+
+</header>
+
+<!-- CONTACT MOBILE MENU SCRIPT -->
+<script>
+const contactHeader = document.querySelector(".header");
+const contactMenuToggle = document.querySelector(".menu-toggle");
+
+if (contactHeader && contactMenuToggle) {
+    contactMenuToggle.addEventListener("click", () => {
+        const isOpen = contactHeader.classList.toggle("menu-open");
+
+        contactMenuToggle.setAttribute("aria-expanded", isOpen);
+        contactMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+    });
+
+    contactHeader.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            contactHeader.classList.remove("menu-open");
+            contactMenuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+</script>
+
+
+    <!-- CONTACT SECTION -->
+    <main class="contact-page">
+
+        <section class="contact-heading">
+            <h1>Contact</h1>
+            <h2>Book Your Appointment</h2>
+            <p>
+                We’re here to help you with your beauty needs.
+                Get in touch with SHANZ Beauty Salon & Academy
+                and let us make your experience special.
+            </p>
+        </section>
+
+
+        <!-- GOOGLE MAP -->
+        <section class="contact-map">
+            <iframe
+                src="https://www.google.com/maps?q=Rama%20Towers,%20Anna%20Salai,%20Melachinthamani,%20Tiruchirappalli,%20Tamil%20Nadu%20620002&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </section>
+
+
+        <!-- CONTACT DETAILS -->
+        <section class="contact-details">
+
+            <h2>SHANZ Beauty Salon & Academy</h2>
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <h3>OUR ADDRESS</h3>
+                    <p>
+                        Rama Towers, Anna Salai,<br>
+                        New Colony, Melachinthamani,<br>
+                        Tiruchirappalli, Tamil Nadu – 620002.
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>CALL US</h3>
+                    <p>+91 99629 91888</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>OPENING HOURS</h3>
+                   
+                    <p>Every Day: 10:00 AM – 7:00 PM</p>
+                </div>
+
+            </div>
+
+            <a href="appointment.html" class="contact-book-btn">
+                BOOK YOUR APPOINTMENT
+            </a>
+
+        </section>
+    </main>
+<!-- MAIN FOOTER -->
+<footer class="main-footer">
+    <div class="footer-content">
+
+        <div class="footer-info">
+            <img src="shanz-logo.png" alt="SHANZ Logo">
+            <h3>SHANZ Beauty Salon & Academy</h3>
+            <p>Beauty, creativity and personal care come together at SHANZ.</p>
+        </div>
+
+        <div class="footer-menu">
+            <h3>QUICK LINKS</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>VISIT US</h3>
+            <p>Rama Towers, Anna Salai, New Colony, Melachinthamani, Tiruchirappalli, Tamil Nadu 620002, India.</p>
+            <a href="contact.html">Get in Touch</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026 SHANZ Beauty Salon & Academy | All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919962991888"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with SHANZ on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.917-2.207-.242-.579-.487-.5-.669-.51-.173-.009-.371-.011-.57-.011-.198 0-.52.074-.792.371s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.051 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.89-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.438 9.886-9.886 9.886m8.41-18.295A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.946L.05 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.83 11.83 0 0 0-3.475-8.411"/>
+    </svg>
+
+    WhatsApp
+</a>
+
+
+</body>
+</html>

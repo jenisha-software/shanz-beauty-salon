@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services | SHANZ Beauty Salon & Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    
+<!-- RESPONSIVE HEADER -->
+<header class="header">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+        <img src="shanz-logo.png" alt="SHANZ Logo">
+        <div class="brand-name">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="main-navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="mobile-contact-link">Contact</a>
+    </nav>
+
+    <!-- DESKTOP CONTACT BUTTON -->
+    <a href="contact.html" class="contact-btn header-contact-btn">
+        Contact
+    </a>
+
+</header>
+
+<!-- SERVICES MOBILE MENU SCRIPT -->
+<script>
+const servicesHeader = document.querySelector(".header");
+const servicesMenuToggle = document.querySelector(".menu-toggle");
+
+if (servicesHeader && servicesMenuToggle) {
+    servicesMenuToggle.addEventListener("click", () => {
+        const isOpen = servicesHeader.classList.toggle("menu-open");
+
+        servicesMenuToggle.setAttribute("aria-expanded", isOpen);
+        servicesMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+    });
+
+    servicesHeader.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            servicesHeader.classList.remove("menu-open");
+            servicesMenuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+</script>
+
+<!-- SERVICES HERO -->
+<section class="services-hero">
+    <div class="services-hero-content">
+
+        <span>SHANZ BEAUTY SALON & ACADEMY</span>
+
+        <h1>Our Beauty Services</h1>
+
+        <p>Professional Beauty Treatments Designed for Every Style</p>
+
+        <a href="appointment.html" class="services-hero-btn">
+            BOOK AN APPOINTMENT
+        </a>
+
+    </div>
+</section>
+
+    <!-- OUR SERVICES INTRODUCTION -->
+<section class="services-intro">
+
+    <div class="services-intro-image">
+        <img src="s.jpg" alt="SHANZ Beauty Services">
+    </div>
+
+    <div class="services-intro-content">
+
+        <span>OUR SERVICES</span>
+
+        <h2>Explore Our Beauty Services</h2>
+
+        <p>
+            At SHANZ Beauty Salon & Academy, we offer a range of
+            beauty services designed to enhance your natural beauty
+            and help you feel confident every day.
+        </p>
+
+        <p>
+            Our beauty services focus on personal care, creativity
+            and attention to detail. Whether you are preparing for
+            a special occasion or looking for everyday beauty care,
+            we aim to make every visit comfortable and enjoyable.
+        </p>
+
+        <p>
+            Explore our services and discover the beauty experience
+            that suits your style and preferences.
+        </p>
+
+        <a href="appointment.html" class="services-intro-btn">
+            BOOK AN APPOINTMENT
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- HAIR CARE SERVICES -->
+<section class="hair-services-section">
+
+    <div class="hair-services-heading">
+        <span>OUR PROFESSIONAL SERVICES</span>
+        <h2>Hair Care Services</h2>
+        <p>
+            Discover professional hair services designed to keep
+            your hair healthy, stylish and beautiful.
+        </p>
+    </div>
+
+    <div class="hair-services-grid">
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Hair Cut.jpg" alt="Hair Cut">
+            </div>
+            <h3>Hair Cut</h3>
+        </div>
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Blow Dry.jpg" alt="Blow Dry">
+            </div>
+            <h3>Blow Dry</h3>
+        </div>
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Hair Coloring.jpg" alt="Hair Coloring">
+            </div>
+            <h3>Hair Coloring</h3>
+        </div>
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Hair Treatments.jpg" alt="Hair Treatments">
+            </div>
+            <h3>Hair Treatments</h3>
+        </div>
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Hair Extensions.jpg" alt="Hair Extensions">
+            </div>
+            <h3>Hair Extensions</h3>
+        </div>
+
+        <div class="hair-service-item">
+            <div class="hair-service-circle">
+                <img src="Hair Styling.jpg" alt="Hair Styling">
+            </div>
+            <h3>Hair Styling</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NAIL CARE SERVICES -->
+<section class="nail-services-section">
+
+    <div class="nail-services-heading">
+        <span>BEAUTY & NAIL CARE</span>
+        <h2>Nail Care Services</h2>
+        <p>Give your hands and feet the care they deserve with our professional nail treatments.</p>
+    </div>
+
+    <div class="nail-services-grid">
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Classic Manicure.jpg" alt="Classic Manicure">
+            </div>
+            <h3>Classic Manicure</h3>
+        </div>
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Classic Pedicure.jpg" alt="Classic Pedicure">
+            </div>
+            <h3>Classic Pedicure</h3>
+        </div>
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Gel Manicure.jpg" alt="Gel Manicure">
+            </div>
+            <h3>Gel Manicure</h3>
+        </div>
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Gel Pedicure.jpg" alt="Gel Pedicure">
+            </div>
+            <h3>Gel Pedicure</h3>
+        </div>
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Nail Extensions.jpg" alt="Nail Extensions">
+            </div>
+            <h3>Nail Extensions</h3>
+        </div>
+
+        <div class="nail-service-item">
+            <div class="nail-service-circle">
+                <img src="Nail Art & Nail Design.jpg" alt="Nail Art and Nail Design">
+            </div>
+            <h3>Nail Art & Nail Design</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BODY SERVICES -->
+<section class="body-services-section">
+
+    <div class="body-services-heading">
+        <span>RELAX • REFRESH • REJUVENATE</span>
+        <h2>Body Services</h2>
+        <p>Experience relaxing beauty treatments that refresh your skin and enhance your natural glow.</p>
+    </div>
+
+    <div class="body-services-grid">
+
+        <div class="body-service-item">
+            <div class="body-service-circle">
+                <img src="Eyelash Extension.jpg" alt="Eyelash Extension">
+            </div>
+            <h3>Eyelash Extension</h3>
+        </div>
+
+        <div class="body-service-item">
+            <div class="body-service-circle">
+                <img src="Facials.jpg" alt="Facials">
+            </div>
+            <h3>Facials</h3>
+        </div>
+
+        <div class="body-service-item">
+            <div class="body-service-circle">
+                <img src="Waxing.jpg" alt="Waxing">
+            </div>
+            <h3>Waxing</h3>
+        </div>
+
+        <div class="body-service-item">
+            <div class="body-service-circle">
+                <img src="Threading.jpg" alt="Threading">
+            </div>
+            <h3>Threading</h3>
+        </div>
+
+        <div class="body-service-item">
+            <div class="body-service-circle">
+                <img src="Skin Care Treatments.jpg" alt="Skin Care Treatments">
+            </div>
+            <h3>Skin Care Treatments</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- APPOINTMENT CTA -->
+<section class="services-appointment">
+
+    <div class="services-appointment-content">
+        <span>YOUR BEAUTY JOURNEY STARTS HERE</span>
+
+        <h2>Ready to Refresh Your Look?</h2>
+
+        <p>
+            Treat yourself to professional beauty care.
+            Book your appointment with SHANZ Beauty Salon & Academy today.
+        </p>
+
+        <a href="appointment.html">BOOK YOUR APPOINTMENT</a>
+    </div>
+
+</section>
+
+<!-- MAIN FOOTER -->
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-info">
+            <img src="shanz-logo.png" alt="SHANZ Logo">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+            <p>Makeup | Hair | Nail | Mehndi</p>
+        </div>
+
+        <div class="footer-menu">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Visit Our Salon</h3>
+            <p>Rama Towers, Anna Salai, New Colony, Melachinthamani, Tiruchirappalli, Tamil Nadu 620002.</p>
+            <p>SHANZ Beauty Salon & Academy</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SHANZ Beauty Salon & Academy. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919962991888"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with SHANZ on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.917-2.207-.242-.579-.487-.5-.669-.51-.173-.009-.371-.011-.57-.011-.198 0-.52.074-.792.371s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.051 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.89-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.438 9.886-9.886 9.886m8.41-18.295A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.946L.05 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.83 11.83 0 0 0-3.475-8.411"/>
+    </svg>
+
+    WhatsApp
+</a>
+
+</body>
+</html>

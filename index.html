@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHANZ Beauty Salon & Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- RESPONSIVE HEADER -->
+<header class="header">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+        <img src="shanz-logo.png" alt="SHANZ Logo">
+        <div class="brand-name">
+            <h2>SHANZ</h2>
+            <p>BEAUTY SALON & ACADEMY</p>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="main-navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="mobile-contact-link">Contact</a>
+    </nav>
+
+    <!-- DESKTOP CONTACT BUTTON -->
+    <a href="contact.html" class="contact-btn header-contact-btn">
+        Contact
+    </a>
+
+</header>
+
+<!-- HOME MOBILE MENU SCRIPT -->
+<script>
+const homeHeader = document.querySelector(".header");
+const homeMenuToggle = document.querySelector(".menu-toggle");
+
+if (homeHeader && homeMenuToggle) {
+    homeMenuToggle.addEventListener("click", () => {
+        const isOpen = homeHeader.classList.toggle("menu-open");
+
+        homeMenuToggle.setAttribute("aria-expanded", isOpen);
+        homeMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+    });
+
+    homeHeader.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            homeHeader.classList.remove("menu-open");
+            homeMenuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+</script>
+
+
+
+
+
+
+<!-- HOME HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Everybody Deserves to Glow At SHANZ</h1>
+
+        <h2>Welcome to SHANZ Beauty Salon & Academy</h2>
+
+        <p>
+            At SHANZ Beauty Salon & Academy, we combine
+            expert techniques with quality products to
+            deliver exceptional beauty services.
+            Enjoy a relaxing space where beauty meets comfort.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="appointment.html" class="primary-btn">
+    BOOK APPOINTMENT
+</a>
+
+            <a href="services.html" class="secondary-btn">
+                OUR SERVICES
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+    
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+    <div class="about-image">
+        <img src="work.jpg" alt="SHANZ Beauty Salon">
+    </div>
+
+    <div class="about-content">
+
+        <span>ABOUT US</span>
+
+        <h2>Why People Choose SHANZ!</h2>
+
+        <p>
+            At SHANZ Beauty Salon & Academy, we believe
+            beauty is about feeling confident and comfortable.
+            We aim to provide a welcoming beauty experience
+            with care and attention to every detail.
+        </p>
+
+        <a href="about.html" class="about-btn">
+            KNOW MORE
+        </a>
+
+    </div>
+
+</section>
+<!-- WHY CHOOSE US SECTION -->
+
+<section class="why-choose-section">
+
+    <div class="section-heading">
+        <span>WHY CHOOSE US</span>
+        <h2>Why Choose SHANZ?</h2>
+    </div>
+
+    <div class="features-container">
+
+        <div class="feature-box">
+            <h3> SPECIALIST STAFF </h3>
+            <p>
+                Our skilled beauty professionals provide
+                expert care with attention to every detail.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3> QUALITY PRODUCTS </h3>
+            <p>
+                We use quality beauty products to enhance
+                your natural beauty and glow.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3> EASY APPOINTMENTS </h3>
+            <p>
+                Booking your beauty session is simple
+                and convenient.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3> FEELS LIKE HOME </h3>
+            <p>
+                Enjoy a friendly, comfortable and
+                relaxing salon environment.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- OUR SERVICES SECTION -->
+
+<section class="services-section">
+
+    <div class="services-heading">
+        <span>OUR SERVICES</span>
+        <h2>Explore Our Services</h2>
+        <p>
+            Discover our beauty services, designed to
+            enhance your natural beauty and confidence.
+        </p>
+    </div>
+
+    
+<div class="services-container">
+
+    
+
+
+
+    <!-- HAIR CARE -->
+    <div class="service-box">
+        <div class="service-icon">
+            <!-- Hair Care Icon -->
+            <div class="service-icon">
+    <img src="hair-icon.jpg.png" alt="Hair Care">
+</div>
+        </div>
+        <h3>HAIR CARE</h3>
+        <p>Expert haircuts, styling, coloring, extensions, and nourishing treatments for healthy, beautiful hair.</p>
+    </div>
+
+    <!-- MASSAGE -->
+    <div class="service-box">
+        <div class="service-icon">
+            <div class="service-icon">
+    <img src="massage-icon.jpg.png" alt="Massage">
+</div>
+        </div>
+        <h3>MASSAGE</h3>
+        <p>Relaxing massages that ease tension and refresh your body, leaving you feeling calm and refreshed.</p>
+    </div>
+
+    <!-- SKIN CARE -->
+    <div class="service-box">
+        <div class="service-icon">
+            <div class="service-icon">
+    <img src="skin-icon.jpg.png" alt="Skin Care">
+</div>
+        </div>
+        <h3>SKIN CARE</h3>
+        <p>Nourishing skincare treatments and facials for healthy, glowing and refreshed skin.</p>
+    </div>
+
+    <!-- NAIL CARE -->
+    <div class="service-box">
+        <div class="service-icon">
+            <div class="service-icon">
+    <img src="nail-icon.jpg.png" alt="Nail Care">
+</div>
+        </div>
+        <h3>NAIL CARE</h3>
+        <p>Professional manicures, pedicures, nail extensions and creative nail art designs.</p>
+    </div>
+
+    <!-- WAXING -->
+    <div class="service-box">
+        <div class="service-icon">
+            <div class="service-icon">
+    <img src="waxing-icon.jpg.png" alt="Waxing">
+</div>
+        </div>
+        <h3>WAXING</h3>
+        <p>Gentle waxing services for smooth, clean and hair-free skin.</p>
+    </div>
+
+</div>
+<div class="services-more">
+    <a href="services.html">EXPLORE MORE SERVICES</a>
+</div>
+
+</div>
+</section>
+
+<section class="testimonials-section" id="testimonials">
+
+    <div class="testimonials-heading">
+        <span>CLIENT TESTIMONIALS</span>
+        <h2>What Our Clients Say</h2>
+        <p>Experiences and moments shared by our happy clients.</p>
+    </div>
+
+    <div class="reviews-wrapper">
+
+        <button class="review-arrow" onclick="slideReviews(-1)">&#10094;</button>
+
+        <div class="reviews-slider" id="reviewsSlider">
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">A</div>
+                    <div><h3>Anu R.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>I had a wonderful experience at SHANZ Beauty Salon. The staff were welcoming and made me feel comfortable throughout my visit. I loved the care and attention given to every detail, and I was very happy with the final result. I would definitely love to visit again!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">P</div>
+                    <div><h3>Priya S.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>The salon has such a pleasant and relaxing atmosphere. The beauty service was handled with great care, and the staff were friendly and professional. I really appreciated how they understood what I wanted and delivered a lovely result. A beautiful place for self-care!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">M</div>
+                    <div><h3>Meena K.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>I visited SHANZ for a beauty treatment and had a very comfortable experience. The team was patient, friendly and attentive throughout the service. Everything was done with care, and I left feeling refreshed and happy. I would happily recommend this salon to others!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">D</div>
+                    <div><h3>Divya M.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>Really loved the overall experience at SHANZ. The staff listened carefully to my preferences and made sure I was comfortable. The service was neat and well done, and the final look was exactly what I hoped for. Looking forward to visiting again!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">S</div>
+                    <div><h3>Sneha P.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>I had a lovely time at this salon. The atmosphere was welcoming, and the team took time to understand my needs. I was impressed by their attention to detail and the care they showed during the service. Overall, it was a very pleasant experience!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">R</div>
+                    <div><h3>Ramya V.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>SHANZ is a lovely place to spend some time on yourself. The staff were kind and made the entire experience enjoyable. I appreciated the professional approach and the care taken during my service. I left feeling happy and confident!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">K</div>
+                    <div><h3>Kavitha R.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>From the welcoming atmosphere to the service itself, everything felt comfortable and pleasant. The team was attentive and made sure I was happy with the experience. I truly enjoyed my visit and would love to come back for another beauty session!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-profile">
+                    <div class="review-avatar">N</div>
+                    <div><h3>Nisha T.</h3><span>Sample review</span></div>
+                </div>
+                <div class="review-stars">★★★★★</div>
+                <p>My experience at SHANZ was really nice. The staff were friendly, the atmosphere was relaxing, and I felt well taken care of. I loved the overall service and the attention given to my preferences. A wonderful place for beauty and self-care!</p>
+            </div>
+
+        </div>
+
+        <button class="review-arrow" onclick="slideReviews(1)">&#10095;</button>
+
+    </div>
+
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="home-gallery" id="gallery">
+
+    <div class="gallery-heading">
+        <span>OUR GALLERY</span>
+        <h2>Inside SHANZ Beauty Salon</h2>
+    </div>
+
+    <div class="home-gallery-grid">
+        <img src="gallery1.jpg" alt="SHANZ Beauty Salon">
+        <img src="gallery2.jpg" alt="Beauty Salon">
+        <img src="gallery3.jpg" alt="Beauty Treatment">
+        <img src="gallery4.jpg" alt="Beauty Styling">
+        <img src="gallery5.jpg" alt="Salon Experience">
+        <img src="gallery6.jpg" alt="Beauty Services">
+        <img src="gallery7.jpg" alt="SHANZ Salon">
+        <img src="gallery8.jpg" alt="Beauty Work">
+    </div>
+
+    <div class="gallery-button">
+        <a href="gallery.html">LOAD MORE</a>
+    </div>
+
+</section>
+
+
+
+
+   
+<!-- REFERENCE STYLE FOOTER -->
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-info">
+
+            <img src="shanz-logo.png" alt="SHANZ Beauty Salon Logo">
+
+            <h3>SHANZ Beauty Salon & Academy</h3>
+
+            <p>
+                Rama Towers, Anna Salai, New Colony,
+                Melachinthamani, Tiruchirappalli,
+                Tamil Nadu 620002, India.
+            </p>
+
+        </div>
+
+        <div class="footer-menu">
+
+            <h3>MAIN MENU</h3>
+
+            <a href="index.html">HOME</a>
+            <a href="services.html">SERVICES</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT US</a>
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>FOLLOW US</h3>
+
+            <p>SHANZ Beauty Salon & Academy</p>
+
+            <div class="social-links">
+                <!-- Social links will be added after getting client URLs -->
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            Copyright © 2026 SHANZ Beauty Salon & Academy |
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919962991888"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with SHANZ on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.917-2.207-.242-.579-.487-.5-.669-.51-.173-.009-.371-.011-.57-.011-.198 0-.52.074-.792.371s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.051 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.89-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.438 9.886-9.886 9.886m8.41-18.295A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.946L.05 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.83 11.83 0 0 0-3.475-8.411"/>
+    </svg>
+
+    WhatsApp
+</a>
+
+</body>
+</html>
